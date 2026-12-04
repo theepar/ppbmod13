@@ -40,7 +40,7 @@ class _BookPageState extends State<BookPage> {
           }
           final docs = snapshot.data?.docs ?? [];
           if (docs.isEmpty) {
-            return const Center(child: Text('Belum ada buku 📚'));
+            return const Center(child: Text('Belum ada buku'));
           }
           return ListView.builder(
             padding: const EdgeInsets.all(16),
@@ -91,9 +91,9 @@ class _AddBookSheetState extends State<_AddBookSheet> {
     final title = _titleController.text.trim();
     final author = _authorController.text.trim();
     if (title.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Judul tidak boleh kosong')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Judul tidak boleh kosong')));
       return;
     }
     setState(() => _saving = true);
@@ -103,9 +103,8 @@ class _AddBookSheetState extends State<_AddBookSheet> {
     } catch (e) {
       if (!mounted) return;
       setState(() => _saving = false);
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Gagal menyimpan: $e')),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('Gagal menyimpan: $e')));
     }
   }
 
@@ -125,9 +124,8 @@ class _AddBookSheetState extends State<_AddBookSheet> {
           Text(
             'Tambah Buku Baru',
             textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                  fontWeight: FontWeight.bold,
-                ),
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 16),
           TextField(

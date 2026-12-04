@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219053955349",
+    "project_id": "ppbmod13-deva-4f2a",
+    "storage_bucket": "ppbmod13-deva-4f2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219053955349:android:ced3abfde03988e324b11c",
+        "android_client_info": {
+          "package_name": "com.example.ppbmod13"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV8Fus1KoSQd-LVOeMs30bcpOK-ywlYIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
